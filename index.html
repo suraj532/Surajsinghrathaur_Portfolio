@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suraj Singh Rathaur | Portfolio</title>
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Use the Inter font -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0c1d;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 15% 50%, #2a0845, transparent 60%),
+                        radial-gradient(circle at 85% 50%, #1e1136, transparent 60%),
+                        linear-gradient(to bottom right, rgba(20, 30, 60, 0.4), transparent),
+                        linear-gradient(to top left, rgba(50, 20, 60, 0.4), transparent);
+            background-size: 200% 200%;
+            animation: animateGradient 15s ease-in-out infinite alternate;
+            z-index: -1;
+        }
+
+        @keyframes animateGradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            100% {
+                background-position: 100% 50%;
+            }
+        }
+        
+        .content-card {
+            background-color: rgba(31, 41, 55, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <!-- Header & Hero Section -->
+    <header class="container mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-center text-center md:text-left">
+        <div class="md:w-1/3 mb-8 md:mb-0 md:mr-12">
+            <!-- Profile Picture -->
+            <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden shadow-xl ring-4 ring-purple-600">
+                <img src="https://i.postimg.cc/kX9nZGQn/Gemini-Generated-Image-nhtb07nhtb07nhtb-Copy.png" alt="Suraj Singh Rathaur Profile Picture" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <div class="md:w-2/3">
+            <!-- Name and Title -->
+            <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-2">Hello, I'm <span class="text-purple-400">Suraj Singh Rathaur</span></h1>
+            <p class="text-2xl md:text-3xl text-gray-400 mb-6">Full-Stack Web Developer & Data Analyst</p>
+            <p class="text-lg md:text-xl text-gray-400 mb-8 max-w-2xl mx-auto md:mx-0">
+                I’m a passionate Full-Stack Web Developer and Data Analyst with a strong foundation in C, C++, MySQL, and modern web technologies. I enjoy building scalable web applications, analyzing data for insights, and solving real-world problems through technology. With hands-on experience from internships and projects, I continuously strive to learn, innovate, and improve. My goal is to contribute to impactful projects in the tech industry while growing as a versatile developer.
+            </p>
+            <!-- Call-to-action buttons -->
+            <div class="flex flex-col sm:flex-row justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#projects" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    View My Work
+                </a>
+                <a href="https://drive.google.com/file/d/1JvX9o6kvoiQW_CNvoCglQCQQDoRPByLW/view?usp=sharing" target="_blank" class="bg-purple-600 hover:bg-purple-500 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    View Resume
+                </a>
+            </div>
+            <!-- Social Media Links -->
+            <div class="flex justify-center md:justify-start space-x-6 mt-8">
+                <a href="https://www.linkedin.com/in/thesurajsinghrathaur" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-200" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in text-2xl"></i>
+                </a>
+                <a href="https://github.com/suraj532" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-200" aria-label="GitHub">
+                    <i class="fab fa-github text-2xl"></i>
+                </a>
+                <a href="https://leetcode.com/u/Suraj_Singh_Rathaur/" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-200" aria-label="LeetCode">
+                    <i class="fas fa-code text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container mx-auto px-6 py-16">
+        <h2 class="text-4xl font-bold text-center text-white mb-10">My Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <!-- Project Card 1: Movie Recommendation System -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <img src="https://placehold.co/600x400/1f2937/d1d5db?text=Movie+Recommendation" alt="Movie Recommendation System" class="rounded-2xl mb-4">
+                <h3 class="text-2xl font-bold text-white mb-2">Movie Recommendation System</h3>
+                <p class="text-gray-400 text-sm mb-4">A machine learning–based system that recommends movies to users based on their preferences and past interactions. Implemented collaborative and content-based filtering techniques to improve accuracy.</p>
+                <div class="flex flex-wrap space-x-2">
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Python</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Pandas</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Scikit-learn</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Flask</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">HTML</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">CSS</span>
+                </div>
+                <div class="mt-6 flex space-x-4">
+                    <a href="https://movie-recommender-system-gmkomqewrfaq7inchnmkp6.streamlit.app/" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">Live Demo &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Project Card 2: Real-Time Language Translation App -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <img src="https://placehold.co/600x400/1f2937/d1d5db?text=Language+Translator" alt="Real-Time Language Translation App" class="rounded-2xl mb-4">
+                <h3 class="text-2xl font-bold text-white mb-2">Real-Time Language Translation App</h3>
+                <p class="text-gray-400 text-sm mb-4">A web app that translates text in real-time into multiple languages, enhancing cross-language communication. Integrated APIs for seamless and accurate translations.</p>
+                <div class="flex flex-wrap space-x-2">
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">HTML</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">CSS</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">JavaScript</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Python</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">MySQL</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Google Translate API</span>
+                </div>
+                <div class="mt-6 flex space-x-4">
+                    <a href="https://github.com/suraj532/Real_time_language_translation_app" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">GitHub Repo &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Project Card 3: QR Barcode Scanner -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <img src="https://placehold.co/600x400/1f2937/d1d5db?text=QR+Scanner" alt="QR Barcode Scanner" class="rounded-2xl mb-4">
+                <h3 class="text-2xl font-bold text-white mb-2">QR Barcode Scanner</h3>
+                <p class="text-gray-400 text-sm mb-4">A mobile app that scans QR codes and barcodes using the device camera, providing instant results with a user-friendly interface.</p>
+                <div class="flex flex-wrap space-x-2">
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Java</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Android Studio</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">XML</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">ZXing Library</span>
+                </div>
+                <div class="mt-6 flex space-x-4">
+                    <a href="https://github.com/suraj532/https-github.com-suraj532-QR__BarCode_Scanner" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">GitHub Repo &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Project Card 4: Content Management Tool -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <img src="https://placehold.co/600x400/1f2937/d1d5db?text=CMS+Tool" alt="Content Management Tool" class="rounded-2xl mb-4">
+                <h3 class="text-2xl font-bold text-white mb-2">Content Management Tool</h3>
+                <p class="text-gray-400 text-sm mb-4">A lightweight CMS that allows users to create, edit, and manage digital content efficiently with secure data storage.</p>
+                <div class="flex flex-wrap space-x-2">
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">HTML</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">CSS</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">JavaScript</span>
+                    <span class="bg-purple-600 text-xs px-3 py-1 rounded-full mb-2">Firebase</span>
+                </div>
+                <div class="mt-6 flex space-x-4">
+                    <a href="https://github.com/suraj532/Task_1_Content_Management_Tool" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">GitHub Repo &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="container mx-auto px-6 py-16">
+        <h2 class="text-4xl font-bold text-center text-white mb-10">My Skills</h2>
+        <div class="flex flex-wrap justify-center gap-4">
+            <!-- Programming Languages -->
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">C</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">C++</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Java</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Python</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">SQL</span>
+            <!-- Web Development -->
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">HTML5</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">CSS3</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">JavaScript</span>
+            <!-- Frameworks & Libraries -->
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">React.js</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Node.js</span>
+            <!-- Databases -->
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">MySQL</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Firebase</span>
+            <!-- Tools & Platforms -->
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Git</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">GitHub</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Jupyter Notebook</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Android Studio</span>
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">VS Code</span>
+            <!-- Other Skills -->
+            <span class="bg-gray-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Data Analysis</span>
+            <span class="bg-700 text-white font-medium px-6 py-3 rounded-full shadow-lg">Problem Solving</span>
+        </div>
+    </section>
+
+    <!-- Achievements & Experience Section -->
+    <section id="achievements" class="container mx-auto px-6 py-16">
+        <h2 class="text-4xl font-bold text-center text-white mb-10">Achievements & Experience</h2>
+        <div class="space-y-12">
+            <!-- Achievements Sub-section -->
+            <div class="content-card p-8 rounded-3xl shadow-lg">
+                <h3 class="text-3xl font-bold text-white mb-4">Achievements</h3>
+                <ul class="list-disc list-inside space-y-2 text-lg text-gray-400">
+                    <li>Secured an All-India Rank of 1164 in Naukri Campus Young Turks, India’s largest skill contest.</li>
+                    <li>Solved 750+ problems on LeetCode, maintaining a 300+ day coding streak in 2024.</li>
+                </ul>
+            </div>
+
+            <!-- Internships Sub-section -->
+            <div class="content-card p-8 rounded-3xl shadow-lg">
+                <h3 class="text-3xl font-bold text-white mb-4">Internships</h3>
+                <div class="space-y-6">
+                    <!-- Internship 1: Data Analytics -->
+                    <div>
+                        <h4 class="text-xl font-bold text-white">Data Analytics Intern – Oasis Infobyte</h4>
+                        <p class="text-gray-400 text-sm mb-2">(Aug 2024 – Sep 2024)</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-400">
+                            <li>Performed data analysis and visualization using Python, SQL, and Jupyter Notebook.</li>
+                            <li>Generated actionable insights and prepared reports from structured datasets.</li>
+                        </ul>
+                    </div>
+                    <!-- Internship 2: Full-Stack Web Development -->
+                    <div>
+                        <h4 class="text-xl font-bold text-white">Full-Stack Web Development Intern – AICTE Edunet Foundation</h4>
+                        <p class="text-gray-400 text-sm mb-2">(Feb 2024 - Apr 2024)</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-400">
+                            <li>Built dynamic and scalable web applications using HTML, CSS, JavaScript, React.js, Node.js, and MySQL.</li>
+                            <li>Gained exposure to real-world development workflows and collaboration.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="container mx-auto px-6 py-16">
+        <h2 class="text-4xl font-bold text-center text-white mb-10">Certifications</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Certification Card 1 -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <h3 class="text-2xl font-bold text-white mb-2">Java Development</h3>
+                <p class="text-gray-400 text-sm mb-4">Completed a comprehensive program in Java development on Naukri.com.</p>
+                <div class="mt-6">
+                    <a href="https://www.naukri.com/campus/certificates/participation/v0/68c7b835782243438972a3a4?utm_source=certificate&utm_medium=copy&utm_campaign=68c7b835782243438972a3a4" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">View Credential &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Certification Card 2 -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <h3 class="text-2xl font-bold text-white mb-2">Data Analytics Virtual Experience</h3>
+                <p class="text-gray-400 text-sm mb-4">Completed the Deloitte AU Data Analytics Virtual Experience Program.</p>
+                <div class="mt-6">
+                    <a href="https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">View Credential &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Certification Card 3 -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <h3 class="text-2xl font-bold text-white mb-2">AWS Certified Cloud Practitioner</h3>
+                <p class="text-gray-400 text-sm mb-4">A foundational certification demonstrating a comprehensive understanding of the AWS Cloud platform.</p>
+                <div class="mt-6">
+                    <a href="https://www.credly.com/badges/f81658db-95e5-415b-bf69-f6a3a66c0e71" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">View Credential &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Certification Card 4 -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <h3 class="text-2xl font-bold text-white mb-2">Google Cloud Digital Leader</h3>
+                <p class="text-gray-400 text-sm mb-4">A certification demonstrating foundational knowledge of cloud technology and Google Cloud products.</p>
+                <div class="mt-6">
+                    <a href="https://www.credly.com/go/GDN7lUpruOxY6X6Vq39RGw" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">View Credential &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Certification Card 5 -->
+            <div class="content-card p-6 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <h3 class="text-2xl font-bold text-white mb-2">Google Data Analytics</h3>
+                <p class="text-gray-400 text-sm mb-4">A Coursera certificate in the Google Data Analytics Professional Certificate course.</p>
+                <div class="mt-6">
+                    <a href="https://www.coursera.org/account/accomplishments/verify/GQR6K6QBKAG2" target="_blank" class="text-purple-400 hover:text-purple-300 font-medium">View Credential &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="text-center py-6 text-gray-500 text-sm">
+        <p>&copy; 2025 Suraj Singh Rathaur. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
